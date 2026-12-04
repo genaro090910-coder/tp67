@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+    padding: 20px;
+    background-color: white;}
+
+.contenedor{
+    width: 1000px;
+    height: 480px;
+    margin: 20px auto;
+    border: 3px solid #c92332;
+    display: flex;
+    gap: 15px;
+    padding: 15px;}
+
+.principal{
+    width: 65%;}
+
+.video{
+    height: 290px;
+    border: 2px solid #c92332;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #c92332;
+    font-size: 24px;}
+
+.titulo{
+    height: 80px;
+    margin-top: 10px;
+    padding: 10px;
+    border: 2px solid #c92332;}
+
+.recomendados{
+    width: 35%;}
+
+
+.recomendado{
+    height: 65px;
+    margin-bottom: 9px;
+    display: flex;
+    border: 2px solid #c92332;
+    align-items: center;
+    padding-left: 10px;}
